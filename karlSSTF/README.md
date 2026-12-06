@@ -10,7 +10,6 @@ algorithm; nothing is hard-coded. Standard library only. Requires JDK 16 or newe
 ## Run/Input on cmd inside the folder
 
 ```bash
-javac -d out SSTFGui.java SSTFMainAlgo.java
 java -cp out karlSSTF.SSTFGui
 ```
 
