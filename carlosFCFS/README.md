@@ -10,7 +10,7 @@ Requires JDK/JRE 11 or newer.
 ## Run
 
 ```bash
-java -jar dist/FCFS-Simulator.jar
+java -cp out scheduler.App
 ```
 
 ## Build / test
