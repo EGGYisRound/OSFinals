@@ -7,10 +7,10 @@ A stand-alone Java Swing program for one module of the group project. Every resu
 metrics) is computed by the algorithm; nothing is hard-coded. Standard library only.
 Requires JDK/JRE 11 or newer.
 
-## Run
+## Run/Input on cmd inside the folder
 
 ```bash
-java -jar dist/FCFS-Simulator.jar
+java -cp out scheduler.App
 ```
 
 ## Build / test
